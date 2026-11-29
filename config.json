@@ -1,0 +1,17 @@
+{
+  "ollama": "http://127.0.0.1:11434",
+  "port": 11435,
+  "model": "qwen3.8:27B",
+  "num_ctx": 65536,
+  "num_predict": 4096,
+  "temperature": 0.3,
+  "top_p": 0.9,
+  "think": false,
+  "trigger_ratio": 0.62,
+  "compact_model": "qwen3.5:4b",
+  "compact_num_ctx": 32768,
+  "compact_input_ratio": 0.70,
+  "compact_max_tokens": 2048,
+  "keep_recent_rounds": 4,
+  "timeout": 1800
+}

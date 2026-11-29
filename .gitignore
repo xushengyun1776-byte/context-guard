@@ -1,0 +1,17 @@
+# 运行时数据
+state/
+logs/
+demo_output/
+stress_result.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 系统
+.DS_Store
+Thumbs.db
+*.log
